@@ -1,0 +1,23 @@
+# Google Business Lead Scraper - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Async HTTP client
+aiohttp>=3.9.0
+
+# Browser automation
+playwright>=1.40.0
+
+# Async support
+asyncio-throttle>=1.0.2
+
+# Data handling
+pandas>=2.0.0
+
+# Google Generative AI
+google-generativeai>=0.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+fake-useragent>=1.4.0
+
+# Note: After installing, run: playwright install
